@@ -1,9 +1,9 @@
 {
-    "ultima_actualizacion": "03/12/2026 06:16",
+    "ultima_actualizacion": "04/12/2026 14:22",
     "cultivos": [
         {
             "cultivo": "Aguacate",
-            "ultima_actualizacion": "03/12/2026 06:13",
+            "ultima_actualizacion": "04/12/2026 14:19",
             "precio_promedio": 0,
             "total_mercados": 0,
             "total_estados": 0,
@@ -12,7 +12,7 @@
         },
         {
             "cultivo": "Cebolla",
-            "ultima_actualizacion": "03/12/2026 06:13",
+            "ultima_actualizacion": "04/12/2026 14:19",
             "precio_promedio": 0,
             "total_mercados": 0,
             "total_estados": 0,
@@ -21,16 +21,29 @@
         },
         {
             "cultivo": "Chile",
-            "ultima_actualizacion": "03/12/2026 06:15",
-            "precio_promedio": 0,
-            "total_mercados": 0,
-            "total_estados": 0,
-            "total_presentaciones": 0,
-            "mercados": []
+            "ultima_actualizacion": "04/12/2026 14:20",
+            "precio_promedio": 62.0,
+            "total_mercados": 1,
+            "total_estados": 1,
+            "total_presentaciones": 1,
+            "mercados": [
+                {
+                    "fecha": "04/12/2026",
+                    "producto": "Chile Serrano",
+                    "presentacion": "Kilogramo",
+                    "origen": "Jalisco",
+                    "estado_destino": "Colima",
+                    "lugar_destino": "Centros de distribución de Colima",
+                    "precio_min": 60.0,
+                    "precio_max": 62.0,
+                    "precio_frecuente": 62.0,
+                    "observaciones": ""
+                }
+            ]
         },
         {
             "cultivo": "Lechuga",
-            "ultima_actualizacion": "03/12/2026 06:15",
+            "ultima_actualizacion": "04/12/2026 14:20",
             "precio_promedio": 0,
             "total_mercados": 0,
             "total_estados": 0,
@@ -39,7 +52,7 @@
         },
         {
             "cultivo": "Papa",
-            "ultima_actualizacion": "03/12/2026 06:15",
+            "ultima_actualizacion": "04/12/2026 14:22",
             "precio_promedio": 0,
             "total_mercados": 0,
             "total_estados": 0,
@@ -48,16 +61,41 @@
         },
         {
             "cultivo": "Tomate",
-            "ultima_actualizacion": "03/12/2026 06:15",
-            "precio_promedio": 0,
-            "total_mercados": 0,
-            "total_estados": 0,
-            "total_presentaciones": 0,
-            "mercados": []
+            "ultima_actualizacion": "04/12/2026 14:22",
+            "precio_promedio": 219.0,
+            "total_mercados": 2,
+            "total_estados": 2,
+            "total_presentaciones": 2,
+            "mercados": [
+                {
+                    "fecha": "04/12/2026",
+                    "producto": "Tomate Verde",
+                    "presentacion": "Kilogramo",
+                    "origen": "Jalisco",
+                    "estado_destino": "Colima",
+                    "lugar_destino": "Centros de distribución de Colima",
+                    "precio_min": 35.0,
+                    "precio_max": 38.0,
+                    "precio_frecuente": 38.0,
+                    "observaciones": ""
+                },
+                {
+                    "fecha": "04/12/2026",
+                    "producto": "Tomate Verde",
+                    "presentacion": "Caja de 20 kg.",
+                    "origen": "Distrito Federal",
+                    "estado_destino": "Veracruz",
+                    "lugar_destino": "Mercado Malibrán",
+                    "precio_min": 370.0,
+                    "precio_max": 430.0,
+                    "precio_frecuente": 400.0,
+                    "observaciones": ""
+                }
+            ]
         },
         {
             "cultivo": "Zanahoria",
-            "ultima_actualizacion": "03/12/2026 06:16",
+            "ultima_actualizacion": "04/12/2026 14:22",
             "precio_promedio": 0,
             "total_mercados": 0,
             "total_estados": 0,
