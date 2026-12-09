@@ -1,16 +1,16 @@
 {
-    "ultima_actualizacion": "08/12/2026 17:41",
+    "ultima_actualizacion": "09/12/2026 20:00",
     "cultivos": [
         {
             "cultivo": "Aguacate",
-            "ultima_actualizacion": "08/12/2026 17:39",
+            "ultima_actualizacion": "09/12/2026 19:57",
             "precio_promedio": 276.0,
             "total_mercados": 3,
             "total_estados": 3,
             "total_presentaciones": 3,
             "mercados": [
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Aguacate Pagua",
                     "presentacion": "Caja de 13 kg.",
                     "origen": "Distrito Federal",
@@ -22,7 +22,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Aguacate Pagua",
                     "presentacion": "Caja de 8 kg.",
                     "origen": "Yucatán",
@@ -34,7 +34,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Aguacate Pagua",
                     "presentacion": "Caja de 20 kg.",
                     "origen": "Yucatán",
@@ -49,7 +49,7 @@
         },
         {
             "cultivo": "Cebolla",
-            "ultima_actualizacion": "08/12/2026 17:39",
+            "ultima_actualizacion": "09/12/2026 19:58",
             "precio_promedio": 0,
             "total_mercados": 0,
             "total_estados": 0,
@@ -58,26 +58,38 @@
         },
         {
             "cultivo": "Chile",
-            "ultima_actualizacion": "08/12/2026 17:40",
-            "precio_promedio": 366.7,
-            "total_mercados": 33,
-            "total_estados": 26,
-            "total_presentaciones": 5,
+            "ultima_actualizacion": "09/12/2026 19:59",
+            "precio_promedio": 379.93,
+            "total_mercados": 34,
+            "total_estados": 27,
+            "total_presentaciones": 6,
             "mercados": [
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Kilogramo",
                     "origen": "Sinaloa",
                     "estado_destino": "Aguascalientes",
                     "lugar_destino": "Centro Comercial Agropecuario de Aguascalientes",
-                    "precio_min": 46.0,
-                    "precio_max": 50.0,
-                    "precio_frecuente": 48.0,
+                    "precio_min": 26.0,
+                    "precio_max": 30.0,
+                    "precio_frecuente": 28.0,
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
+                    "producto": "Chile Serrano",
+                    "presentacion": "Arpilla de 24 kg.",
+                    "origen": "Sinaloa",
+                    "estado_destino": "Baja California",
+                    "lugar_destino": "Central de Abasto INDIA, Tijuana",
+                    "precio_min": 430.0,
+                    "precio_max": 430.0,
+                    "precio_frecuente": 430.0,
+                    "observaciones": ""
+                },
+                {
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Kilogramo",
                     "origen": "Chiapas",
@@ -89,7 +101,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Kilogramo",
                     "origen": "Distrito Federal",
@@ -101,7 +113,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Kilogramo",
                     "origen": "Nuevo León",
@@ -113,31 +125,19 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
-                    "producto": "Chile Serrano",
-                    "presentacion": "Kilogramo",
-                    "origen": "Jalisco",
-                    "estado_destino": "Colima",
-                    "lugar_destino": "Centros de distribución de Colima",
-                    "precio_min": 60.0,
-                    "precio_max": 62.0,
-                    "precio_frecuente": 62.0,
-                    "observaciones": ""
-                },
-                {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Arpilla de 20 kg.",
                     "origen": "Sinaloa",
                     "estado_destino": "Chihuahua",
                     "lugar_destino": "Central de Abasto de Chihuahua",
-                    "precio_min": 620.0,
+                    "precio_min": 600.0,
                     "precio_max": 880.0,
                     "precio_frecuente": 640.0,
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Kilogramo",
                     "origen": "Sonora",
@@ -149,7 +149,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Arpilla de 30 kg.",
                     "origen": "San Luis Potosí",
@@ -161,7 +161,19 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
+                    "producto": "Chile Serrano",
+                    "presentacion": "Kilogramo",
+                    "origen": "Nuevo León",
+                    "estado_destino": "Durango",
+                    "lugar_destino": "Centro de Distribución y Abasto de Gómez Palacio",
+                    "precio_min": 23.9,
+                    "precio_max": 27.9,
+                    "precio_frecuente": 25.5,
+                    "observaciones": ""
+                },
+                {
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Arpilla de 30 kg.",
                     "origen": "Jalisco",
@@ -173,7 +185,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Kilogramo",
                     "origen": "Distrito Federal",
@@ -185,7 +197,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Arpilla de 30 kg.",
                     "origen": "México",
@@ -197,19 +209,19 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Arpilla de 30 kg.",
                     "origen": "Jalisco",
                     "estado_destino": "Jalisco",
                     "lugar_destino": "Mercado de Abasto de Guadalajara",
-                    "precio_min": 1500.0,
-                    "precio_max": 1800.0,
-                    "precio_frecuente": 1650.0,
+                    "precio_min": 900.0,
+                    "precio_max": 1050.0,
+                    "precio_frecuente": 975.0,
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Arpilla de 30 kg.",
                     "origen": "Jalisco",
@@ -221,7 +233,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Arpilla de 30 kg.",
                     "origen": "Distrito Federal",
@@ -233,7 +245,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Arpilla de 30 kg.",
                     "origen": "Jalisco",
@@ -241,23 +253,23 @@
                     "lugar_destino": "Central de Abasto de Toluca",
                     "precio_min": 690.0,
                     "precio_max": 750.0,
-                    "precio_frecuente": 750.0,
+                    "precio_frecuente": 690.0,
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Kilogramo",
                     "origen": "Jalisco",
                     "estado_destino": "Michoacán",
                     "lugar_destino": "Mercado de Abasto de Morelia",
                     "precio_min": 27.0,
-                    "precio_max": 28.0,
-                    "precio_frecuente": 28.0,
+                    "precio_max": 30.0,
+                    "precio_frecuente": 27.0,
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Kilogramo",
                     "origen": "Nayarit",
@@ -269,7 +281,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Kilogramo",
                     "origen": "Nayarit",
@@ -281,7 +293,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Kilogramo",
                     "origen": "Sinaloa",
@@ -289,23 +301,23 @@
                     "lugar_destino": "Mercado de Abasto \"Estrella\" de San Nicolás de los Garza",
                     "precio_min": 40.0,
                     "precio_max": 45.0,
-                    "precio_frecuente": 42.0,
+                    "precio_frecuente": 45.0,
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
-                    "presentacion": "Kilogramo",
-                    "origen": "Puebla",
-                    "estado_destino": "Oaxaca",
-                    "lugar_destino": "Módulo de Abasto de Oaxaca",
-                    "precio_min": 25.0,
-                    "precio_max": 27.0,
-                    "precio_frecuente": 25.0,
+                    "presentacion": "Arpilla de 20 kg.",
+                    "origen": "Nayarit",
+                    "estado_destino": "Puebla",
+                    "lugar_destino": "Central de Abasto de Puebla",
+                    "precio_min": 1160.0,
+                    "precio_max": 1240.0,
+                    "precio_frecuente": 1200.0,
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Kilogramo",
                     "origen": "Sinaloa",
@@ -313,11 +325,11 @@
                     "lugar_destino": "Mercado de Abasto de Querétaro",
                     "precio_min": 23.0,
                     "precio_max": 28.0,
-                    "precio_frecuente": 25.0,
+                    "precio_frecuente": 27.0,
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Kilogramo",
                     "origen": "Yucatán",
@@ -329,7 +341,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Kilogramo",
                     "origen": "Zacatecas",
@@ -341,7 +353,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Kilogramo",
                     "origen": "Sinaloa",
@@ -353,7 +365,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Arpilla de 30 kg.",
                     "origen": "Sinaloa",
@@ -365,7 +377,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Kilogramo",
                     "origen": "Chihuahua",
@@ -377,7 +389,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Kilogramo",
                     "origen": "Chihuahua",
@@ -389,7 +401,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Kilogramo",
                     "origen": "Puebla",
@@ -401,7 +413,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Caja de 20 kg.",
                     "origen": "Nuevo León",
@@ -410,22 +422,22 @@
                     "precio_min": 750.0,
                     "precio_max": 1100.0,
                     "precio_frecuente": 1000.0,
-                    "observaciones": "}"
+                    "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Arpilla de 28 kg.",
                     "origen": "Puebla",
                     "estado_destino": "Tamaulipas",
                     "lugar_destino": "Módulo de Abasto de Tampico, Madero y Altamira",
-                    "precio_min": 425.0,
-                    "precio_max": 624.0,
-                    "precio_frecuente": 624.0,
+                    "precio_min": 422.0,
+                    "precio_max": 623.0,
+                    "precio_frecuente": 623.0,
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Kilogramo",
                     "origen": "Veracruz",
@@ -437,7 +449,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Kilogramo",
                     "origen": "Distrito Federal",
@@ -449,7 +461,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Chile Serrano",
                     "presentacion": "Kilogramo",
                     "origen": "Nayarit",
@@ -464,26 +476,26 @@
         },
         {
             "cultivo": "Lechuga",
-            "ultima_actualizacion": "08/12/2026 17:40",
-            "precio_promedio": 235.33,
+            "ultima_actualizacion": "09/12/2026 19:59",
+            "precio_promedio": 235.0,
             "total_mercados": 6,
             "total_estados": 6,
             "total_presentaciones": 4,
             "mercados": [
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Lechuga Romanita sin clasificacion",
                     "presentacion": "Pieza",
                     "origen": "Aguascalientes",
                     "estado_destino": "Aguascalientes",
                     "lugar_destino": "Centro Comercial Agropecuario de Aguascalientes",
-                    "precio_min": 8.0,
-                    "precio_max": 12.0,
-                    "precio_frecuente": 10.0,
+                    "precio_min": 6.0,
+                    "precio_max": 10.0,
+                    "precio_frecuente": 8.0,
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Lechuga Romanita sin clasificacion",
                     "presentacion": "Caja de 10 pzas.",
                     "origen": "Distrito Federal",
@@ -495,7 +507,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Lechuga Romanita sin clasificacion",
                     "presentacion": "Caja de 24 pzas.",
                     "origen": "Sinaloa",
@@ -507,7 +519,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Lechuga Romanita sin clasificacion",
                     "presentacion": "Docena",
                     "origen": "México",
@@ -519,7 +531,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Lechuga Romanita sin clasificacion",
                     "presentacion": "Caja de 24 pzas.",
                     "origen": "Zacatecas",
@@ -531,7 +543,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Lechuga Romanita sin clasificacion",
                     "presentacion": "Caja de 24 pzas.",
                     "origen": "Jalisco",
@@ -546,14 +558,14 @@
         },
         {
             "cultivo": "Papa",
-            "ultima_actualizacion": "08/12/2026 17:41",
+            "ultima_actualizacion": "09/12/2026 20:00",
             "precio_promedio": 40.0,
             "total_mercados": 1,
             "total_estados": 1,
             "total_presentaciones": 1,
             "mercados": [
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Papaya Roja",
                     "presentacion": "Kilogramo",
                     "origen": "Baja California",
@@ -568,26 +580,38 @@
         },
         {
             "cultivo": "Tomate",
-            "ultima_actualizacion": "08/12/2026 17:41",
-            "precio_promedio": 257.88,
-            "total_mercados": 36,
-            "total_estados": 26,
-            "total_presentaciones": 9,
+            "ultima_actualizacion": "09/12/2026 20:00",
+            "precio_promedio": 284.38,
+            "total_mercados": 37,
+            "total_estados": 27,
+            "total_presentaciones": 11,
             "mercados": [
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Kilogramo",
                     "origen": "Sinaloa",
                     "estado_destino": "Aguascalientes",
                     "lugar_destino": "Centro Comercial Agropecuario de Aguascalientes",
-                    "precio_min": 27.0,
-                    "precio_max": 32.0,
-                    "precio_frecuente": 29.0,
+                    "precio_min": 13.0,
+                    "precio_max": 17.0,
+                    "precio_frecuente": 15.0,
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
+                    "producto": "Tomate Verde",
+                    "presentacion": "Caja de 17 kg.",
+                    "origen": "Zacatecas",
+                    "estado_destino": "Baja California",
+                    "lugar_destino": "Central de Abasto INDIA, Tijuana",
+                    "precio_min": 700.0,
+                    "precio_max": 700.0,
+                    "precio_frecuente": 700.0,
+                    "observaciones": ""
+                },
+                {
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Kilogramo",
                     "origen": "Baja California Sur",
@@ -599,7 +623,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Caja de 25 kg.",
                     "origen": "Distrito Federal",
@@ -611,7 +635,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Kilogramo",
                     "origen": "Sinaloa",
@@ -623,31 +647,19 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
-                    "producto": "Tomate Verde",
-                    "presentacion": "Kilogramo",
-                    "origen": "Jalisco",
-                    "estado_destino": "Colima",
-                    "lugar_destino": "Centros de distribución de Colima",
-                    "precio_min": 35.0,
-                    "precio_max": 38.0,
-                    "precio_frecuente": 38.0,
-                    "observaciones": ""
-                },
-                {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Kilogramo",
                     "origen": "Chiapas",
                     "estado_destino": "Chiapas",
                     "lugar_destino": "Central de Abasto de Tuxtla Gutiérrez",
-                    "precio_min": 28.0,
-                    "precio_max": 32.0,
+                    "precio_min": 30.0,
+                    "precio_max": 36.0,
                     "precio_frecuente": 30.0,
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Kilogramo",
                     "origen": "Jalisco",
@@ -659,31 +671,43 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Kilogramo",
                     "origen": "Michoacán",
                     "estado_destino": "DF",
                     "lugar_destino": "Central de Abasto de Iztapalapa DF",
-                    "precio_min": 11.0,
-                    "precio_max": 16.0,
-                    "precio_frecuente": 14.0,
+                    "precio_min": 10.0,
+                    "precio_max": 15.0,
+                    "precio_frecuente": 13.0,
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
+                    "producto": "Tomate Verde",
+                    "presentacion": "Kilogramo",
+                    "origen": "Sinaloa",
+                    "estado_destino": "Durango",
+                    "lugar_destino": "Centro de Distribución y Abasto de Gómez Palacio",
+                    "precio_min": 53.0,
+                    "precio_max": 75.0,
+                    "precio_frecuente": 62.5,
+                    "observaciones": ""
+                },
+                {
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Arpilla de 35 kg.",
                     "origen": "Sinaloa",
                     "estado_destino": "Guanajuato",
                     "lugar_destino": "Central de Abasto de León",
-                    "precio_min": 245.0,
-                    "precio_max": 245.0,
-                    "precio_frecuente": 245.0,
+                    "precio_min": 735.0,
+                    "precio_max": 735.0,
+                    "precio_frecuente": 735.0,
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Kilogramo",
                     "origen": "Puebla",
@@ -695,7 +719,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Kilogramo",
                     "origen": "Puebla",
@@ -707,31 +731,31 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Arpilla de 30 kg.",
                     "origen": "Jalisco",
                     "estado_destino": "Jalisco",
                     "lugar_destino": "Mercado de Abasto de Guadalajara",
-                    "precio_min": 960.0,
-                    "precio_max": 1050.0,
-                    "precio_frecuente": 1005.0,
+                    "precio_min": 480.0,
+                    "precio_max": 660.0,
+                    "precio_frecuente": 570.0,
                     "observaciones": "SIN CASCARA"
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Arpilla de 30 kg.",
                     "origen": "Zacatecas",
                     "estado_destino": "Jalisco",
                     "lugar_destino": "Mercado de Abasto de Guadalajara",
-                    "precio_min": 840.0,
-                    "precio_max": 900.0,
-                    "precio_frecuente": 870.0,
+                    "precio_min": 450.0,
+                    "precio_max": 600.0,
+                    "precio_frecuente": 525.0,
                     "observaciones": "CON CASCARA"
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Arpilla de 30 kg.",
                     "origen": "Jalisco",
@@ -743,7 +767,7 @@
                     "observaciones": "SIN CASCARA"
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Arpilla de 30 kg.",
                     "origen": "Sinaloa",
@@ -755,7 +779,7 @@
                     "observaciones": "CON CASCARA"
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Kilogramo",
                     "origen": "Aguascalientes",
@@ -767,7 +791,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Kilogramo",
                     "origen": "México",
@@ -779,7 +803,7 @@
                     "observaciones": "TOMATE MANZANO"
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Kilogramo",
                     "origen": "Nayarit",
@@ -791,7 +815,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Kilogramo",
                     "origen": "Nayarit",
@@ -803,31 +827,31 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Kilogramo",
-                    "origen": "Nuevo León",
+                    "origen": "Sinaloa",
                     "estado_destino": "Nuevo León",
                     "lugar_destino": "Mercado de Abasto \"Estrella\" de San Nicolás de los Garza",
-                    "precio_min": 45.0,
-                    "precio_max": 55.0,
-                    "precio_frecuente": 50.0,
+                    "precio_min": 34.0,
+                    "precio_max": 38.0,
+                    "precio_frecuente": 35.0,
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
-                    "presentacion": "Kilogramo",
-                    "origen": "Oaxaca",
-                    "estado_destino": "Oaxaca",
-                    "lugar_destino": "Módulo de Abasto de Oaxaca",
-                    "precio_min": 25.0,
-                    "precio_max": 28.0,
-                    "precio_frecuente": 28.0,
+                    "presentacion": "Arpilla de 38 kg.",
+                    "origen": "Nayarit",
+                    "estado_destino": "Puebla",
+                    "lugar_destino": "Central de Abasto de Puebla",
+                    "precio_min": 722.0,
+                    "precio_max": 798.0,
+                    "precio_frecuente": 760.0,
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Kilogramo",
                     "origen": "Guanajuato",
@@ -839,19 +863,19 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Caja de 22 kg.",
                     "origen": "Yucatán",
                     "estado_destino": "Quintana Roo",
                     "lugar_destino": "Mercado de Chetumal, Quintana Roo",
-                    "precio_min": 1276.0,
-                    "precio_max": 1276.0,
-                    "precio_frecuente": 1276.0,
+                    "precio_min": 1386.0,
+                    "precio_max": 1386.0,
+                    "precio_frecuente": 1386.0,
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Kilogramo",
                     "origen": "México",
@@ -863,19 +887,19 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Kilogramo",
                     "origen": "Jalisco",
                     "estado_destino": "Sinaloa",
                     "lugar_destino": "Central de Abasto de Culiacán",
-                    "precio_min": 23.0,
-                    "precio_max": 23.0,
-                    "precio_frecuente": 23.0,
+                    "precio_min": 20.0,
+                    "precio_max": 20.0,
+                    "precio_frecuente": 20.0,
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Kilogramo",
                     "origen": "Sinaloa",
@@ -887,7 +911,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Kilogramo",
                     "origen": "Jalisco",
@@ -899,7 +923,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Kilogramo",
                     "origen": "Sinaloa",
@@ -911,7 +935,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Caja de 28 kg.",
                     "origen": "Puebla",
@@ -923,7 +947,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Caja de 21 kg.",
                     "origen": "Nuevo León",
@@ -935,19 +959,19 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Caja de 16 kg.",
                     "origen": "Puebla",
                     "estado_destino": "Tamaulipas",
                     "lugar_destino": "Módulo de Abasto de Tampico, Madero y Altamira",
-                    "precio_min": 280.0,
-                    "precio_max": 310.0,
-                    "precio_frecuente": 310.0,
+                    "precio_min": 270.0,
+                    "precio_max": 305.0,
+                    "precio_frecuente": 305.0,
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Kilogramo",
                     "origen": "Puebla",
@@ -959,7 +983,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Kilogramo",
                     "origen": "Puebla",
@@ -971,7 +995,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Caja de 20 kg.",
                     "origen": "Distrito Federal",
@@ -983,7 +1007,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Kilogramo",
                     "origen": "Distrito Federal",
@@ -995,7 +1019,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Tomate Verde",
                     "presentacion": "Kilogramo",
                     "origen": "Jalisco",
@@ -1010,26 +1034,26 @@
         },
         {
             "cultivo": "Zanahoria",
-            "ultima_actualizacion": "08/12/2026 17:41",
-            "precio_promedio": 130.72,
-            "total_mercados": 9,
-            "total_estados": 7,
+            "ultima_actualizacion": "09/12/2026 20:00",
+            "precio_promedio": 130.45,
+            "total_mercados": 10,
+            "total_estados": 8,
             "total_presentaciones": 5,
             "mercados": [
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Zanahoria polvo",
                     "presentacion": "Arpilla de 20 kg.",
                     "origen": "Zacatecas",
                     "estado_destino": "Aguascalientes",
                     "lugar_destino": "Centro Comercial Agropecuario de Aguascalientes",
-                    "precio_min": 58.0,
-                    "precio_max": 62.0,
-                    "precio_frecuente": 60.0,
+                    "precio_min": 68.0,
+                    "precio_max": 72.0,
+                    "precio_frecuente": 70.0,
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Zanahoria polvo",
                     "presentacion": "Arpilla de 25 kg.",
                     "origen": "Puebla",
@@ -1041,7 +1065,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Zanahoria polvo",
                     "presentacion": "Arpilla de 25 kg.",
                     "origen": "México",
@@ -1053,7 +1077,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Zanahoria polvo",
                     "presentacion": "Arpilla de 23 kg.",
                     "origen": "Guanajuato",
@@ -1065,7 +1089,7 @@
                     "observaciones": "PRE ENFRIADA"
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Zanahoria polvo",
                     "presentacion": "Arpilla de 23 kg.",
                     "origen": "Guanajuato",
@@ -1077,7 +1101,7 @@
                     "observaciones": "PRE ENFRIADA"
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Zanahoria polvo",
                     "presentacion": "Arpilla de 24 kg.",
                     "origen": "Distrito Federal",
@@ -1086,22 +1110,22 @@
                     "precio_min": 140.0,
                     "precio_max": 200.0,
                     "precio_frecuente": 180.0,
-                    "observaciones": "BOLSA DE 23 KG."
+                    "observaciones": "BOLSA DE 23KG."
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Zanahoria polvo",
                     "presentacion": "Arpilla de 23 kg.",
                     "origen": "México",
                     "estado_destino": "México",
                     "lugar_destino": "Central de Abasto de Toluca",
-                    "precio_min": 140.0,
-                    "precio_max": 150.0,
-                    "precio_frecuente": 140.0,
+                    "precio_min": 120.0,
+                    "precio_max": 130.0,
+                    "precio_frecuente": 130.0,
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Zanahoria polvo",
                     "presentacion": "Arpilla de 22 kg.",
                     "origen": "Guanajuato",
@@ -1113,7 +1137,7 @@
                     "observaciones": ""
                 },
                 {
-                    "fecha": "08/12/2026",
+                    "fecha": "09/12/2026",
                     "producto": "Zanahoria polvo",
                     "presentacion": "Arpilla de 20 kg.",
                     "origen": "Zacatecas",
@@ -1121,7 +1145,19 @@
                     "lugar_destino": "Mercado de Abasto \"Estrella\" de San Nicolás de los Garza",
                     "precio_min": 120.0,
                     "precio_max": 140.0,
-                    "precio_frecuente": 130.0,
+                    "precio_frecuente": 120.0,
+                    "observaciones": ""
+                },
+                {
+                    "fecha": "09/12/2026",
+                    "producto": "Zanahoria polvo",
+                    "presentacion": "Arpilla de 23 kg.",
+                    "origen": "Puebla",
+                    "estado_destino": "Puebla",
+                    "lugar_destino": "Central de Abasto de Puebla",
+                    "precio_min": 115.0,
+                    "precio_max": 161.0,
+                    "precio_frecuente": 138.0,
                     "observaciones": ""
                 }
             ]
