@@ -1,9 +1,9 @@
 {
-    "ultima_actualizacion": "29/12/2026 14:34",
+    "ultima_actualizacion": "30/12/2026 13:42",
     "cultivos": [
         {
             "cultivo": "Aguacate",
-            "ultima_actualizacion": "29/12/2026 14:32",
+            "ultima_actualizacion": "30/12/2026 13:40",
             "precio_promedio": 0,
             "total_mercados": 0,
             "total_estados": 0,
@@ -12,7 +12,7 @@
         },
         {
             "cultivo": "Cebolla",
-            "ultima_actualizacion": "29/12/2026 14:33",
+            "ultima_actualizacion": "30/12/2026 13:40",
             "precio_promedio": 0,
             "total_mercados": 0,
             "total_estados": 0,
@@ -21,29 +21,16 @@
         },
         {
             "cultivo": "Chile",
-            "ultima_actualizacion": "29/12/2026 14:33",
-            "precio_promedio": 62.0,
-            "total_mercados": 1,
-            "total_estados": 1,
-            "total_presentaciones": 1,
-            "mercados": [
-                {
-                    "fecha": "29/12/2026",
-                    "producto": "Chile Serrano",
-                    "presentacion": "Kilogramo",
-                    "origen": "Jalisco",
-                    "estado_destino": "Colima",
-                    "lugar_destino": "Centros de distribución de Colima",
-                    "precio_min": 60.0,
-                    "precio_max": 62.0,
-                    "precio_frecuente": 62.0,
-                    "observaciones": ""
-                }
-            ]
+            "ultima_actualizacion": "30/12/2026 13:41",
+            "precio_promedio": 0,
+            "total_mercados": 0,
+            "total_estados": 0,
+            "total_presentaciones": 0,
+            "mercados": []
         },
         {
             "cultivo": "Lechuga",
-            "ultima_actualizacion": "29/12/2026 14:33",
+            "ultima_actualizacion": "30/12/2026 13:41",
             "precio_promedio": 0,
             "total_mercados": 0,
             "total_estados": 0,
@@ -52,51 +39,25 @@
         },
         {
             "cultivo": "Papa",
-            "ultima_actualizacion": "29/12/2026 14:34",
-            "precio_promedio": 18.0,
-            "total_mercados": 1,
-            "total_estados": 1,
-            "total_presentaciones": 1,
-            "mercados": [
-                {
-                    "fecha": "29/12/2026",
-                    "producto": "Papaya Maradol",
-                    "presentacion": "Kilogramo",
-                    "origen": "Colima",
-                    "estado_destino": "Colima",
-                    "lugar_destino": "Centros de distribución de Colima",
-                    "precio_min": 17.0,
-                    "precio_max": 18.0,
-                    "precio_frecuente": 18.0,
-                    "observaciones": ""
-                }
-            ]
+            "ultima_actualizacion": "30/12/2026 13:42",
+            "precio_promedio": 0,
+            "total_mercados": 0,
+            "total_estados": 0,
+            "total_presentaciones": 0,
+            "mercados": []
         },
         {
             "cultivo": "Tomate",
-            "ultima_actualizacion": "29/12/2026 14:34",
-            "precio_promedio": 38.0,
-            "total_mercados": 1,
-            "total_estados": 1,
-            "total_presentaciones": 1,
-            "mercados": [
-                {
-                    "fecha": "29/12/2026",
-                    "producto": "Tomate Verde",
-                    "presentacion": "Kilogramo",
-                    "origen": "Jalisco",
-                    "estado_destino": "Colima",
-                    "lugar_destino": "Centros de distribución de Colima",
-                    "precio_min": 35.0,
-                    "precio_max": 38.0,
-                    "precio_frecuente": 38.0,
-                    "observaciones": ""
-                }
-            ]
+            "ultima_actualizacion": "30/12/2026 13:42",
+            "precio_promedio": 0,
+            "total_mercados": 0,
+            "total_estados": 0,
+            "total_presentaciones": 0,
+            "mercados": []
         },
         {
             "cultivo": "Zanahoria",
-            "ultima_actualizacion": "29/12/2026 14:34",
+            "ultima_actualizacion": "30/12/2026 13:42",
             "precio_promedio": 0,
             "total_mercados": 0,
             "total_estados": 0,
